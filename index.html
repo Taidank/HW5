@@ -1,0 +1,75 @@
+<!--
+File: index.html
+GUI Assignment: HW5 Scrabble
+Tai Dao, UMass Lowell Managament Information System Major, tai_dao@student.uml.edu
+
+This is my index file for the general layout of the scrabble board and rack. Features a score section, word section, the board itself and rack.
+Also implemented sliders instead of buttons.
+
+I just copied my hw4 html, so it kind of a mess. Sorry!
+sources: 
+
+My friends who helped me: Kelvin and Luka (with guidance)
+
+https://www.w3schools.com/howto/howto_js_rangeslider.asp
+https://www.w3schools.com/howto/howto_js_draggable.asp
+https://code.jquery.com/ui/1.13.2/themes/le-frog/jquery-ui.css my UI theme i borrowed
+
+
+
+Copyright (c) 2025 by Dao. All rights reserved. May be freely copied or
+excerpted for educational purposes with credit to the author.
+updated by Tai on December 16, 2025 at 11:00 AM
+-->
+
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>HW5 Scrabble Game</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" type="text/css" href="CSS/style.css">
+    <link rel="stylesheet" href="https://code.jquery.com/ui/1.13.2/themes/le-frog/jquery-ui.css">
+
+
+</head>
+
+<body>
+    <h1 class="page-title text-center">Scrabble Game</h1>
+    <!--Creating a bootstrap container to hold all the content-->
+    <div class="container">
+        <div id=score>SCORE:</div>
+        <div id=Word>WORD:</div>
+        <div id="ScrabbleBoard"></div>
+        <div id="ScrabbleBag">
+        </div>
+    </div>
+    <div class="button-row">
+        <div class="slider-group">
+             <!--sliders from HW 4-->
+            <div class="slider-label">Submit</div>
+            <div id="submit-slider"></div>
+        </div>
+        <div class="slider-group">
+            <div class="slider-label">Reset</div>
+            <div id="reset-slider"></div>
+        </div>
+    </div>
+
+    <br>
+
+    <!--loading in all our javascript and jquerey-->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://code.jquery.com/ui/1.13.2/jquery-ui.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/jquery-validation@1.19.5/dist/jquery.validate.min.js"></script>
+    <script src="Javascript/script.js"></script>
+</body>
+<p>Made by Tai Dao 2025 <sup>&trade;</sup></p>
+
+</html>
